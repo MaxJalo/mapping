@@ -70,18 +70,8 @@ python predict.py
 ```
 mapping/
 ├── solution/
-│   ├── train.py              # Обучение моделей
-│   └── predict.py            # Инференс и оценка
-├── test-task/
-│   ├── split.json            # Разбиение train/val
-│   ├── train/                # 56 тренировочных сессий
-│   └── val/                  # 14 валидационных сессий
-├── models/                   # Обученные коэффициенты
-│   ├── coeffs_top_x.npy
-│   ├── coeffs_top_y.npy
-│   ├── coeffs_bottom_x.npy
-│   └── coeffs_bottom_y.npy
-└── metrics.txt               # Результаты оценки
+   ├── train.py              # Обучение моделей
+   └── predict.py            # Инференс и оценка
 ```
 
 ---
